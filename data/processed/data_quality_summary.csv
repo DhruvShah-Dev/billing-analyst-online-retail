@@ -1,0 +1,9 @@
+check,value,rate,severity,treatment
+Raw rows,1067371,1.0,Info,Preserved in source workbook.
+Exact duplicate candidate rows,34335,0.032167821685243465,High,Excluded from analytical baseline; retained in the raw source and quantified as a sensitivity.
+Rows missing customer ID,235151,0.22763098285054925,High,Kept for billing totals; excluded from customer-level retention and concentration analysis.
+Rows missing description,4275,0.004138287533057899,Medium,Kept when invoice mathematics is valid; excluded from named-product rankings.
+Zero-price positive-quantity rows,2621,0.0025371816664666092,Medium,Flagged; contributes zero to value metrics.
+Negative-price rows,5,4.8401023778454965e-06,High,Flagged as adjustments/exceptions; not silently converted to sales.
+Cancellation lines without observable prior matching sale key,3619,0.1894466837669476,Medium,"Flagged; may reflect pre-period purchases, missing customer IDs, or incomplete references."
+High-value positive lines above the 99.9th percentile,1008,0.0009757646393736521,Medium,Retained and flagged for exception review; no automatic winsorization.

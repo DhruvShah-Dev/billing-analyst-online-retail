@@ -1,0 +1,2048 @@
+{
+  "surface": "report",
+  "title": "Growth is real, but billing controls leave preventable value and customer insight at risk",
+  "generatedAt": "2026-10-28T18:00:08.515062+00:00",
+  "asOf": "2011-12-09T12:50:00",
+  "status": "observed",
+  "buildStatus": "complete",
+  "exportPreferences": {
+    "selected": null,
+    "destinations": []
+  },
+  "queries": {
+    "monthly_billing": {
+      "rows": [
+        {
+          "month": "2009-12",
+          "gross_sales_gbp": 822483.95,
+          "cancellation_value_gbp": 25835.45,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 796648.5,
+          "cancellation_rate": 0.03141149441274812,
+          "completed_invoice_count": 1682
+        },
+        {
+          "month": "2010-01",
+          "gross_sales_gbp": 651155.112,
+          "cancellation_value_gbp": 28675.61,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 622479.502,
+          "cancellation_rate": 0.04403806323799544,
+          "completed_invoice_count": 1105
+        },
+        {
+          "month": "2010-02",
+          "gross_sales_gbp": 551504.726,
+          "cancellation_value_gbp": 20612.93,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 531265.366,
+          "cancellation_rate": 0.03737579938707542,
+          "completed_invoice_count": 1201
+        },
+        {
+          "month": "2010-03",
+          "gross_sales_gbp": 830915.261,
+          "cancellation_value_gbp": 67668.02,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 763247.241,
+          "cancellation_rate": 0.08143793137047702,
+          "completed_invoice_count": 1681
+        },
+        {
+          "month": "2010-04",
+          "gross_sales_gbp": 678875.252,
+          "cancellation_value_gbp": 37354.2,
+          "bad_debt_adjustment_gbp": 53594.36,
+          "net_billed_value_gbp": 587926.692,
+          "cancellation_rate": 0.055023658455589125,
+          "completed_invoice_count": 1462
+        },
+        {
+          "month": "2010-05",
+          "gross_sales_gbp": 657705.5,
+          "cancellation_value_gbp": 44434.78,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 613270.72,
+          "cancellation_rate": 0.06756029864430205,
+          "completed_invoice_count": 1500
+        },
+        {
+          "month": "2010-06",
+          "gross_sales_gbp": 749537.31,
+          "cancellation_value_gbp": 72463.44,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 677073.87,
+          "cancellation_rate": 0.09667756232174753,
+          "completed_invoice_count": 1645
+        },
+        {
+          "month": "2010-07",
+          "gross_sales_gbp": 648810.27,
+          "cancellation_value_gbp": 31444.79,
+          "bad_debt_adjustment_gbp": 44031.79,
+          "net_billed_value_gbp": 573333.6900000001,
+          "cancellation_rate": 0.048465308664118405,
+          "completed_invoice_count": 1529
+        },
+        {
+          "month": "2010-08",
+          "gross_sales_gbp": 695251.91,
+          "cancellation_value_gbp": 40477.52,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 654774.39,
+          "cancellation_rate": 0.05821993354897795,
+          "completed_invoice_count": 1425
+        },
+        {
+          "month": "2010-09",
+          "gross_sales_gbp": 921696.991,
+          "cancellation_value_gbp": 70591.03,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 851105.961,
+          "cancellation_rate": 0.07658810942130981,
+          "completed_invoice_count": 1839
+        },
+        {
+          "month": "2010-10",
+          "gross_sales_gbp": 1161902.22,
+          "cancellation_value_gbp": 81290.74,
+          "bad_debt_adjustment_gbp": 38925.87,
+          "net_billed_value_gbp": 1041685.61,
+          "cancellation_rate": 0.06996349486276049,
+          "completed_invoice_count": 2301
+        },
+        {
+          "month": "2010-11",
+          "gross_sales_gbp": 1464293.142,
+          "cancellation_value_gbp": 47595.94,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 1416697.202,
+          "cancellation_rate": 0.03250437950900408,
+          "completed_invoice_count": 2747
+        },
+        {
+          "month": "2010-12",
+          "gross_sales_gbp": 821452.73,
+          "cancellation_value_gbp": 74729.12,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 746723.61,
+          "cancellation_rate": 0.09097190534627597,
+          "completed_invoice_count": 1559
+        },
+        {
+          "month": "2011-01",
+          "gross_sales_gbp": 689811.61,
+          "cancellation_value_gbp": 131363.05000000002,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 558448.5599999999,
+          "cancellation_rate": 0.19043322567447077,
+          "completed_invoice_count": 1086
+        },
+        {
+          "month": "2011-02",
+          "gross_sales_gbp": 522545.56,
+          "cancellation_value_gbp": 25519.15,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 497026.41,
+          "cancellation_rate": 0.04883622013743644,
+          "completed_invoice_count": 1100
+        },
+        {
+          "month": "2011-03",
+          "gross_sales_gbp": 716215.26,
+          "cancellation_value_gbp": 34201.28,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 682013.98,
+          "cancellation_rate": 0.04775279432052313,
+          "completed_invoice_count": 1454
+        },
+        {
+          "month": "2011-04",
+          "gross_sales_gbp": 536968.491,
+          "cancellation_value_gbp": 44600.65,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 492367.841,
+          "cancellation_rate": 0.08306008778455494,
+          "completed_invoice_count": 1246
+        },
+        {
+          "month": "2011-05",
+          "gross_sales_gbp": 769296.61,
+          "cancellation_value_gbp": 47202.51,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 722094.1,
+          "cancellation_rate": 0.061358011183748756,
+          "completed_invoice_count": 1681
+        },
+        {
+          "month": "2011-06",
+          "gross_sales_gbp": 760547.01,
+          "cancellation_value_gbp": 70569.78,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 689977.23,
+          "cancellation_rate": 0.09278818938490074,
+          "completed_invoice_count": 1533
+        },
+        {
+          "month": "2011-07",
+          "gross_sales_gbp": 718076.121,
+          "cancellation_value_gbp": 37919.13,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 680156.991,
+          "cancellation_rate": 0.05280656032287139,
+          "completed_invoice_count": 1475
+        },
+        {
+          "month": "2011-08",
+          "gross_sales_gbp": 757841.38,
+          "cancellation_value_gbp": 54330.8,
+          "bad_debt_adjustment_gbp": 22124.12,
+          "net_billed_value_gbp": 681386.46,
+          "cancellation_rate": 0.07169151940475987,
+          "completed_invoice_count": 1361
+        },
+        {
+          "month": "2011-09",
+          "gross_sales_gbp": 1056435.192,
+          "cancellation_value_gbp": 38838.51,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 1017596.682,
+          "cancellation_rate": 0.03676374120637965,
+          "completed_invoice_count": 1837
+        },
+        {
+          "month": "2011-10",
+          "gross_sales_gbp": 1151263.73,
+          "cancellation_value_gbp": 81895.5,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 1069368.23,
+          "cancellation_rate": 0.07113530798021406,
+          "completed_invoice_count": 2040
+        },
+        {
+          "month": "2011-11",
+          "gross_sales_gbp": 1503866.78,
+          "cancellation_value_gbp": 47720.979999999996,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 1456145.8,
+          "cancellation_rate": 0.031732185745867725,
+          "completed_invoice_count": 2769
+        },
+        {
+          "month": "2011-12",
+          "gross_sales_gbp": 637808.33,
+          "cancellation_value_gbp": 205089.27000000002,
+          "bad_debt_adjustment_gbp": 0,
+          "net_billed_value_gbp": 432719.06,
+          "cancellation_rate": 0.32155313807206004,
+          "completed_invoice_count": 819
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Group deduplicated line items by calendar month; sum positive sales, absolute negative cancellations, and signed billed value."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: monthly billing",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Exact duplicate candidate rows excluded",
+          "All countries",
+          "2009-12-01 through 2011-12-09"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "year_comparison": {
+      "rows": [
+        {
+          "period": "2010 Jan-Nov",
+          "gross_sales_gbp": 9011647.693999998,
+          "cancellation_value_gbp": 542609,
+          "bad_debt_adjustment_gbp": 136552.02,
+          "net_billed_value_gbp": 8332860.244000001,
+          "cancellation_rate": 0.06021196327518128
+        },
+        {
+          "period": "2011 Jan-Nov",
+          "gross_sales_gbp": 9182867.743999999,
+          "cancellation_value_gbp": 614161.34,
+          "bad_debt_adjustment_gbp": 22124.12,
+          "net_billed_value_gbp": 8546582.284,
+          "cancellation_rate": 0.06688121370377868
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Compare January-November 2010 with January-November 2011 to avoid the partial December 2011 period."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: comparable-period billing",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Exact duplicate candidate rows excluded",
+          "January-November only",
+          "2010 versus 2011"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "data_quality": {
+      "rows": [
+        {
+          "check": "Raw rows",
+          "value": 1067371,
+          "rate": 1,
+          "severity": "Info",
+          "treatment": "Preserved in source workbook."
+        },
+        {
+          "check": "Exact duplicate candidate rows",
+          "value": 34335,
+          "rate": 0.032167821685243465,
+          "severity": "High",
+          "treatment": "Excluded from analytical baseline; retained in the raw source and quantified as a sensitivity."
+        },
+        {
+          "check": "Rows missing customer ID",
+          "value": 235151,
+          "rate": 0.22763098285054925,
+          "severity": "High",
+          "treatment": "Kept for billing totals; excluded from customer-level retention and concentration analysis."
+        },
+        {
+          "check": "Rows missing description",
+          "value": 4275,
+          "rate": 0.004138287533057899,
+          "severity": "Medium",
+          "treatment": "Kept when invoice mathematics is valid; excluded from named-product rankings."
+        },
+        {
+          "check": "Zero-price positive-quantity rows",
+          "value": 2621,
+          "rate": 0.0025371816664666092,
+          "severity": "Medium",
+          "treatment": "Flagged; contributes zero to value metrics."
+        },
+        {
+          "check": "Negative-price rows",
+          "value": 5,
+          "rate": 0.0000048401023778454965,
+          "severity": "High",
+          "treatment": "Flagged as adjustments/exceptions; not silently converted to sales."
+        },
+        {
+          "check": "Cancellation lines without observable prior matching sale key",
+          "value": 3619,
+          "rate": 0.1894466837669476,
+          "severity": "Medium",
+          "treatment": "Flagged; may reflect pre-period purchases, missing customer IDs, or incomplete references."
+        },
+        {
+          "check": "High-value positive lines above the 99.9th percentile",
+          "value": 1008,
+          "rate": 0.0009757646393736521,
+          "severity": "Medium",
+          "treatment": "Retained and flagged for exception review; no automatic winsorization."
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Profile completeness, exact duplicates, domain validity, cancellation linkage, and extreme positive line values."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: data-quality assessment",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Raw and deduplicated grains compared"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "top_products": {
+      "rows": [
+        {
+          "stock_code": "22423",
+          "description": "REGENCY CAKESTAND 3 TIER",
+          "gross_sales_gbp": 330590.32,
+          "gross_units": 26478,
+          "cancellation_value_gbp": 16545.3,
+          "cancelled_units": 1450,
+          "value_cancellation_rate": 0.05004774489464785,
+          "unit_cancellation_rate": 0.05476244429337563
+        },
+        {
+          "stock_code": "85123A",
+          "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+          "gross_sales_gbp": 260990.22,
+          "gross_units": 94658,
+          "cancellation_value_gbp": 9387.1,
+          "cancelled_units": 3637,
+          "value_cancellation_rate": 0.035967248121404706,
+          "unit_cancellation_rate": 0.03842253164022058
+        },
+        {
+          "stock_code": "23843",
+          "description": "PAPER CRAFT , LITTLE BIRDIE",
+          "gross_sales_gbp": 168469.6,
+          "gross_units": 80995,
+          "cancellation_value_gbp": 168469.6,
+          "cancelled_units": 80995,
+          "value_cancellation_rate": 1,
+          "unit_cancellation_rate": 1
+        },
+        {
+          "stock_code": "47566",
+          "description": "PARTY BUNTING",
+          "gross_sales_gbp": 148318.28,
+          "gross_units": 28200,
+          "cancellation_value_gbp": 1238.5500000000002,
+          "cancelled_units": 285,
+          "value_cancellation_rate": 0.008350622728364974,
+          "unit_cancellation_rate": 0.010106382978723405
+        },
+        {
+          "stock_code": "85099B",
+          "description": "JUMBO BAG RED RETROSPOT",
+          "gross_sales_gbp": 148073.47,
+          "gross_units": 77699,
+          "cancellation_value_gbp": 2127.42,
+          "cancelled_units": 1191,
+          "value_cancellation_rate": 0.014367327246400047,
+          "unit_cancellation_rate": 0.015328382604666726
+        },
+        {
+          "stock_code": "84879",
+          "description": "ASSORTED COLOUR BIRD ORNAMENT",
+          "gross_sales_gbp": 129324.49,
+          "gross_units": 80082,
+          "cancellation_value_gbp": 774.0699999999999,
+          "cancelled_units": 511,
+          "value_cancellation_rate": 0.00598548658494613,
+          "unit_cancellation_rate": 0.006380959516495592
+        },
+        {
+          "stock_code": "22086",
+          "description": "PAPER CHAIN KIT 50'S CHRISTMAS",
+          "gross_sales_gbp": 117760.29000000001,
+          "gross_units": 35084,
+          "cancellation_value_gbp": 1461.7,
+          "cancelled_units": 590,
+          "value_cancellation_rate": 0.0124125033999152,
+          "unit_cancellation_rate": 0.01681678257895337
+        },
+        {
+          "stock_code": "23166",
+          "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "gross_sales_gbp": 81700.92000000001,
+          "gross_units": 78033,
+          "cancellation_value_gbp": 77479.64,
+          "cancelled_units": 74494,
+          "value_cancellation_rate": 0.9483325279568454,
+          "unit_cancellation_rate": 0.9546473927697257
+        },
+        {
+          "stock_code": "79321",
+          "description": "CHILLI LIGHTS",
+          "gross_sales_gbp": 80540.88,
+          "gross_units": 15841,
+          "cancellation_value_gbp": 635.75,
+          "cancelled_units": 145,
+          "value_cancellation_rate": 0.007893506999178554,
+          "unit_cancellation_rate": 0.009153462533930939
+        },
+        {
+          "stock_code": "84347",
+          "description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+          "gross_sales_gbp": 71300.4,
+          "gross_units": 31409,
+          "cancellation_value_gbp": 330.45000000000005,
+          "cancelled_units": 9381,
+          "value_cancellation_rate": 0.004634616355588469,
+          "unit_cancellation_rate": 0.2986723550574676
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Aggregate merchandise sale lines by stock code and normalized description; exclude known non-merchandise codes."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: product billing",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Merchandise items only",
+          "Top 10 by gross billed sales"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "product_cancellation_risk": {
+      "rows": [
+        {
+          "stock_code": "23843",
+          "description": "PAPER CRAFT , LITTLE BIRDIE",
+          "gross_sales_gbp": 168469.6,
+          "gross_units": 80995,
+          "cancellation_value_gbp": 168469.6,
+          "cancelled_units": 80995,
+          "value_cancellation_rate": 1,
+          "unit_cancellation_rate": 1
+        },
+        {
+          "stock_code": "23166",
+          "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "gross_sales_gbp": 81700.92000000001,
+          "gross_units": 78033,
+          "cancellation_value_gbp": 77479.64,
+          "cancelled_units": 74494,
+          "value_cancellation_rate": 0.9483325279568454,
+          "unit_cancellation_rate": 0.9546473927697257
+        },
+        {
+          "stock_code": "22423",
+          "description": "REGENCY CAKESTAND 3 TIER",
+          "gross_sales_gbp": 330590.32,
+          "gross_units": 26478,
+          "cancellation_value_gbp": 16545.3,
+          "cancelled_units": 1450,
+          "value_cancellation_rate": 0.05004774489464785,
+          "unit_cancellation_rate": 0.05476244429337563
+        },
+        {
+          "stock_code": "85123A",
+          "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+          "gross_sales_gbp": 260990.22,
+          "gross_units": 94658,
+          "cancellation_value_gbp": 9387.1,
+          "cancelled_units": 3637,
+          "value_cancellation_rate": 0.035967248121404706,
+          "unit_cancellation_rate": 0.03842253164022058
+        },
+        {
+          "stock_code": "71477",
+          "description": "COLOUR GLASS. STAR T-LIGHT HOLDER",
+          "gross_sales_gbp": 41099.79,
+          "gross_units": 14077,
+          "cancellation_value_gbp": 6966.66,
+          "cancelled_units": 2520,
+          "value_cancellation_rate": 0.1695059755779774,
+          "unit_cancellation_rate": 0.1790154152163103
+        },
+        {
+          "stock_code": "21108",
+          "description": "FAIRY CAKE FLANNEL ASSORTED COLOUR",
+          "gross_sales_gbp": 25407.27,
+          "gross_units": 12962,
+          "cancellation_value_gbp": 6614.370000000001,
+          "cancelled_units": 3159,
+          "value_cancellation_rate": 0.26033375486622534,
+          "unit_cancellation_rate": 0.24371239006326184
+        },
+        {
+          "stock_code": "79323W",
+          "description": "WHITE CHERRY LIGHTS",
+          "gross_sales_gbp": 18048.72,
+          "gross_units": 3004,
+          "cancellation_value_gbp": 6421.1,
+          "cancelled_units": 1088,
+          "value_cancellation_rate": 0.3557648409416291,
+          "unit_cancellation_rate": 0.3621837549933422
+        },
+        {
+          "stock_code": "84078A",
+          "description": "SET/4 WHITE RETRO STORAGE CUBES",
+          "gross_sales_gbp": 43844.96000000001,
+          "gross_units": 1128,
+          "cancellation_value_gbp": 5187.650000000001,
+          "cancelled_units": 147,
+          "value_cancellation_rate": 0.11831804613346665,
+          "unit_cancellation_rate": 0.13031914893617022
+        },
+        {
+          "stock_code": "23113",
+          "description": "PANTRY CHOPPING BOARD",
+          "gross_sales_gbp": 5868.5,
+          "gross_units": 1154,
+          "cancellation_value_gbp": 4803.0599999999995,
+          "cancelled_units": 946,
+          "value_cancellation_rate": 0.8184476442020958,
+          "unit_cancellation_rate": 0.8197573656845754
+        },
+        {
+          "stock_code": "48185",
+          "description": "DOORMAT FAIRY CAKE",
+          "gross_sales_gbp": 34191.53,
+          "gross_units": 5095,
+          "cancellation_value_gbp": 4650.2,
+          "cancelled_units": 688,
+          "value_cancellation_rate": 0.13600444320567112,
+          "unit_cancellation_rate": 0.1350343473994112
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "For products with at least GBP 5,000 gross sales, rank absolute cancellation value and calculate cancellation value divided by gross sales."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: product cancellation risk",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Merchandise items with at least GBP 5,000 gross sales",
+          "Top 10 by cancellation value"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "country_performance": {
+      "rows": [
+        {
+          "country": "United Kingdom",
+          "gross_sales_gbp": 17410196.117,
+          "gross_units": 9187753,
+          "positive_invoice_count": 36535,
+          "cancellation_value_gbp": 1265833.21,
+          "cancellation_invoice_count": 7314,
+          "net_billed_proxy_gbp": 16144362.906999998,
+          "cancellation_rate": 0.07270643027185608,
+          "avg_gross_invoice_gbp": 476.5347233337895
+        },
+        {
+          "country": "EIRE",
+          "gross_sales_gbp": 658767.31,
+          "gross_units": 336329,
+          "positive_invoice_count": 626,
+          "cancellation_value_gbp": 48813.53,
+          "cancellation_invoice_count": 180,
+          "net_billed_proxy_gbp": 609953.78,
+          "cancellation_rate": 0.07409828821044565,
+          "avg_gross_invoice_gbp": 1052.343945686901
+        },
+        {
+          "country": "Netherlands",
+          "gross_sales_gbp": 554038.09,
+          "gross_units": 383879,
+          "positive_invoice_count": 228,
+          "cancellation_value_gbp": 5707.39,
+          "cancellation_invoice_count": 21,
+          "net_billed_proxy_gbp": 548330.7,
+          "cancellation_rate": 0.010301439743971396,
+          "avg_gross_invoice_gbp": 2429.9916228070174
+        },
+        {
+          "country": "Germany",
+          "gross_sales_gbp": 425019.711,
+          "gross_units": 225154,
+          "positive_invoice_count": 789,
+          "cancellation_value_gbp": 13060.55,
+          "cancellation_invoice_count": 306,
+          "net_billed_proxy_gbp": 411959.161,
+          "cancellation_rate": 0.030729280694466423,
+          "avg_gross_invoice_gbp": 538.6815095057034
+        },
+        {
+          "country": "France",
+          "gross_sales_gbp": 350456.09,
+          "gross_units": 271901,
+          "positive_invoice_count": 622,
+          "cancellation_value_gbp": 28722.7,
+          "cancellation_invoice_count": 124,
+          "net_billed_proxy_gbp": 321733.39,
+          "cancellation_rate": 0.08195805642869552,
+          "avg_gross_invoice_gbp": 563.4342282958199
+        },
+        {
+          "country": "Australia",
+          "gross_sales_gbp": 169283.46,
+          "gross_units": 103759,
+          "positive_invoice_count": 95,
+          "cancellation_value_gbp": 2839.04,
+          "cancellation_invoice_count": 22,
+          "net_billed_proxy_gbp": 166444.41999999998,
+          "cancellation_rate": 0.016770923751204047,
+          "avg_gross_invoice_gbp": 1781.9311578947368
+        },
+        {
+          "country": "Switzerland",
+          "gross_sales_gbp": 100685.59,
+          "gross_units": 52762,
+          "positive_invoice_count": 93,
+          "cancellation_value_gbp": 1282.53,
+          "cancellation_invoice_count": 30,
+          "net_billed_proxy_gbp": 99403.06,
+          "cancellation_rate": 0.012737969753169247,
+          "avg_gross_invoice_gbp": 1082.640752688172
+        },
+        {
+          "country": "Spain",
+          "gross_sales_gbp": 108332.49,
+          "gross_units": 50307,
+          "positive_invoice_count": 154,
+          "cancellation_value_gbp": 17319.05,
+          "cancellation_invoice_count": 34,
+          "net_billed_proxy_gbp": 91013.44,
+          "cancellation_rate": 0.1598693983679319,
+          "avg_gross_invoice_gbp": 703.4577272727273
+        },
+        {
+          "country": "Sweden",
+          "gross_sales_gbp": 91869.82,
+          "gross_units": 88633,
+          "positive_invoice_count": 105,
+          "cancellation_value_gbp": 4094.3,
+          "cancellation_invoice_count": 24,
+          "net_billed_proxy_gbp": 87775.52,
+          "cancellation_rate": 0.04456632221550015,
+          "avg_gross_invoice_gbp": 874.9506666666667
+        },
+        {
+          "country": "Denmark",
+          "gross_sales_gbp": 68580.69,
+          "gross_units": 237471,
+          "positive_invoice_count": 43,
+          "cancellation_value_gbp": 4121.099999999999,
+          "cancellation_invoice_count": 10,
+          "net_billed_proxy_gbp": 64459.590000000004,
+          "cancellation_rate": 0.06009125892434152,
+          "avg_gross_invoice_gbp": 1594.8997674418606
+        },
+        {
+          "country": "Belgium",
+          "gross_sales_gbp": 65387.82,
+          "gross_units": 34768,
+          "positive_invoice_count": 149,
+          "cancellation_value_gbp": 2178.9300000000003,
+          "cancellation_invoice_count": 34,
+          "net_billed_proxy_gbp": 63208.89,
+          "cancellation_rate": 0.033323178536920184,
+          "avg_gross_invoice_gbp": 438.84442953020135
+        },
+        {
+          "country": "Portugal",
+          "gross_sales_gbp": 56283.53,
+          "gross_units": 27719,
+          "positive_invoice_count": 95,
+          "cancellation_value_gbp": 4879.85,
+          "cancellation_invoice_count": 29,
+          "net_billed_proxy_gbp": 51403.68,
+          "cancellation_rate": 0.08670120726258641,
+          "avg_gross_invoice_gbp": 592.4582105263157
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Aggregate gross sales and cancellation value by normalized country; net billed proxy equals gross sales less cancellation value."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: country performance",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Top 12 countries by net billed proxy",
+          "Exact duplicate candidate rows excluded"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "customer_concentration": {
+      "rows": [
+        {
+          "customer_id": 18102,
+          "gross_sales_gbp": 580987.04,
+          "positive_invoice_count": 145,
+          "last_purchase": "2011-12-09",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 10606.43,
+          "net_billed_value_gbp": 570380.61,
+          "recency_days": 0,
+          "cancellation_rate": 0.01825588054425448
+        },
+        {
+          "customer_id": 14646,
+          "gross_sales_gbp": 528602.52,
+          "positive_invoice_count": 151,
+          "last_purchase": "2011-12-08",
+          "country": "Netherlands",
+          "cancellation_value_gbp": 5260.45,
+          "net_billed_value_gbp": 523342.07,
+          "recency_days": 1,
+          "cancellation_rate": 0.00995161733243345
+        },
+        {
+          "customer_id": 14156,
+          "gross_sales_gbp": 313437.62,
+          "positive_invoice_count": 156,
+          "last_purchase": "2011-11-30",
+          "country": "EIRE",
+          "cancellation_value_gbp": 17374.18,
+          "net_billed_value_gbp": 296063.44,
+          "recency_days": 9,
+          "cancellation_rate": 0.055431061529882725
+        },
+        {
+          "customer_id": 14911,
+          "gross_sales_gbp": 291420.81,
+          "positive_invoice_count": 398,
+          "last_purchase": "2011-12-08",
+          "country": "EIRE",
+          "cancellation_value_gbp": 25662.9,
+          "net_billed_value_gbp": 265757.91,
+          "recency_days": 1,
+          "cancellation_rate": 0.08806131586827996
+        },
+        {
+          "customer_id": 17450,
+          "gross_sales_gbp": 244784.25,
+          "positive_invoice_count": 51,
+          "last_purchase": "2011-12-01",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 13393.699999999999,
+          "net_billed_value_gbp": 231390.55,
+          "recency_days": 8,
+          "cancellation_rate": 0.05471634715060303
+        },
+        {
+          "customer_id": 13694,
+          "gross_sales_gbp": 195640.69,
+          "positive_invoice_count": 143,
+          "last_purchase": "2011-12-06",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 5619.85,
+          "net_billed_value_gbp": 190020.84,
+          "recency_days": 3,
+          "cancellation_rate": 0.028725363828966257
+        },
+        {
+          "customer_id": 17511,
+          "gross_sales_gbp": 172132.87,
+          "positive_invoice_count": 60,
+          "last_purchase": "2011-12-07",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 3641.25,
+          "net_billed_value_gbp": 168491.62,
+          "recency_days": 2,
+          "cancellation_rate": 0.02115371689323486
+        },
+        {
+          "customer_id": 12415,
+          "gross_sales_gbp": 144458.37,
+          "positive_invoice_count": 28,
+          "last_purchase": "2011-11-15",
+          "country": "Australia",
+          "cancellation_value_gbp": 1189.08,
+          "net_billed_value_gbp": 143269.29,
+          "recency_days": 24,
+          "cancellation_rate": 0.008231298747175398
+        },
+        {
+          "customer_id": 16684,
+          "gross_sales_gbp": 147142.77,
+          "positive_invoice_count": 55,
+          "last_purchase": "2011-12-05",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 5640.52,
+          "net_billed_value_gbp": 141502.25,
+          "recency_days": 4,
+          "cancellation_rate": 0.038333653770416316
+        },
+        {
+          "customer_id": 15061,
+          "gross_sales_gbp": 126389.02,
+          "positive_invoice_count": 127,
+          "last_purchase": "2011-12-06",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 1427.04,
+          "net_billed_value_gbp": 124961.98,
+          "recency_days": 3,
+          "cancellation_rate": 0.01129085422135562
+        },
+        {
+          "customer_id": 15311,
+          "gross_sales_gbp": 114966.42,
+          "positive_invoice_count": 208,
+          "last_purchase": "2011-12-09",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 3227.06,
+          "net_billed_value_gbp": 111739.36,
+          "recency_days": 0,
+          "cancellation_rate": 0.028069587623934016
+        },
+        {
+          "customer_id": 13089,
+          "gross_sales_gbp": 113416.91,
+          "positive_invoice_count": 203,
+          "last_purchase": "2011-12-07",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 3523.6699999999996,
+          "net_billed_value_gbp": 109893.24,
+          "recency_days": 2,
+          "cancellation_rate": 0.031068294842453385
+        },
+        {
+          "customer_id": 17949,
+          "gross_sales_gbp": 117314.08,
+          "positive_invoice_count": 118,
+          "last_purchase": "2011-12-08",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 19732.49,
+          "net_billed_value_gbp": 97581.59,
+          "recency_days": 1,
+          "cancellation_rate": 0.1682022311388369
+        },
+        {
+          "customer_id": 14298,
+          "gross_sales_gbp": 91194.49,
+          "positive_invoice_count": 82,
+          "last_purchase": "2011-12-01",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 705.1800000000001,
+          "net_billed_value_gbp": 90489.31,
+          "recency_days": 8,
+          "cancellation_rate": 0.0077327040263068525
+        },
+        {
+          "customer_id": 16029,
+          "gross_sales_gbp": 117763.62,
+          "positive_invoice_count": 107,
+          "last_purchase": "2011-11-01",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 28058.15,
+          "net_billed_value_gbp": 89705.47,
+          "recency_days": 38,
+          "cancellation_rate": 0.23825821590742544
+        },
+        {
+          "customer_id": 15769,
+          "gross_sales_gbp": 88612.52,
+          "positive_invoice_count": 46,
+          "last_purchase": "2011-12-02",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 4434.9400000000005,
+          "net_billed_value_gbp": 84177.58,
+          "recency_days": 7,
+          "cancellation_rate": 0.05004868386544024
+        },
+        {
+          "customer_id": 13798,
+          "gross_sales_gbp": 75428.87,
+          "positive_invoice_count": 110,
+          "last_purchase": "2011-12-08",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 2261.95,
+          "net_billed_value_gbp": 73166.92,
+          "recency_days": 1,
+          "cancellation_rate": 0.0299878547829233
+        },
+        {
+          "customer_id": 15838,
+          "gross_sales_gbp": 73205.5,
+          "positive_invoice_count": 34,
+          "last_purchase": "2011-11-28",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 478.09,
+          "net_billed_value_gbp": 72727.41,
+          "recency_days": 11,
+          "cancellation_rate": 0.006530793451311718
+        },
+        {
+          "customer_id": 12931,
+          "gross_sales_gbp": 92347.34,
+          "positive_invoice_count": 57,
+          "last_purchase": "2011-11-18",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 21047.670000000002,
+          "net_billed_value_gbp": 71299.67,
+          "recency_days": 21,
+          "cancellation_rate": 0.22791853019264013
+        },
+        {
+          "customer_id": 17841,
+          "gross_sales_gbp": 68545.25,
+          "positive_invoice_count": 211,
+          "last_purchase": "2011-12-08",
+          "country": "United Kingdom",
+          "cancellation_value_gbp": 1358.38,
+          "net_billed_value_gbp": 67186.87,
+          "recency_days": 1,
+          "cancellation_rate": 0.0198172739905391
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Aggregate identified-customer positive sales, cancellation value, signed net billed value, invoice frequency, and recency."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: customer value",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Rows with a customer ID",
+          "Top 20 by signed net billed value"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "extreme_reversals": {
+      "rows": [
+        {
+          "invoice_no": "541431",
+          "stock_code": "23166",
+          "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "quantity": 74215,
+          "invoice_date": "2011-01-18",
+          "unit_price_gbp": 1.04,
+          "customer_id": 12346,
+          "line_amount_gbp": 77183.6,
+          "transaction_type": "positive_sale"
+        },
+        {
+          "invoice_no": "C541433",
+          "stock_code": "23166",
+          "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+          "quantity": -74215,
+          "invoice_date": "2011-01-18",
+          "unit_price_gbp": 1.04,
+          "customer_id": 12346,
+          "line_amount_gbp": -77183.6,
+          "transaction_type": "cancellation_or_return"
+        },
+        {
+          "invoice_no": "581483",
+          "stock_code": "23843",
+          "description": "PAPER CRAFT , LITTLE BIRDIE",
+          "quantity": 80995,
+          "invoice_date": "2011-12-09",
+          "unit_price_gbp": 2.08,
+          "customer_id": 16446,
+          "line_amount_gbp": 168469.6,
+          "transaction_type": "positive_sale"
+        },
+        {
+          "invoice_no": "C581484",
+          "stock_code": "23843",
+          "description": "PAPER CRAFT , LITTLE BIRDIE",
+          "quantity": -80995,
+          "invoice_date": "2011-12-09",
+          "unit_price_gbp": 2.08,
+          "customer_id": 16446,
+          "line_amount_gbp": -168469.6,
+          "transaction_type": "cancellation_or_return"
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Trace every sale and cancellation line for the two products whose cancellation value was dominated by quantities of at least 70,000 units."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: extreme order reversals",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Stock codes 23843 and 23166",
+          "Absolute quantity at least 70,000 units"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "bad_debt_adjustments": {
+      "rows": [
+        {
+          "invoice_no": "A506401",
+          "invoice_date": "2010-04-29",
+          "description": "Adjust bad debt",
+          "quantity": 1,
+          "unit_price_gbp": -53594.36,
+          "line_amount_gbp": -53594.36
+        },
+        {
+          "invoice_no": "A516228",
+          "invoice_date": "2010-07-19",
+          "description": "Adjust bad debt",
+          "quantity": 1,
+          "unit_price_gbp": -44031.79,
+          "line_amount_gbp": -44031.79
+        },
+        {
+          "invoice_no": "A528059",
+          "invoice_date": "2010-10-20",
+          "description": "Adjust bad debt",
+          "quantity": 1,
+          "unit_price_gbp": -38925.87,
+          "line_amount_gbp": -38925.87
+        },
+        {
+          "invoice_no": "A563186",
+          "invoice_date": "2011-08-12",
+          "description": "Adjust bad debt",
+          "quantity": 1,
+          "unit_price_gbp": -11062.06,
+          "line_amount_gbp": -11062.06
+        },
+        {
+          "invoice_no": "A563187",
+          "invoice_date": "2011-08-12",
+          "description": "Adjust bad debt",
+          "quantity": 1,
+          "unit_price_gbp": -11062.06,
+          "line_amount_gbp": -11062.06
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Select all negative-unit-price rows and retain their signed values as separately classified bad-debt adjustments."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: bad-debt adjustments",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Negative unit price"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "summary_metrics": {
+      "rows": [
+        {
+          "gross_sales_gbp": 20476260.448,
+          "cancellation_value_gbp": 1462424.1800000002,
+          "bad_debt_adjustment_gbp": 158676.13999999998,
+          "net_billed_value_gbp": 18855533.698,
+          "cancellation_rate": 0.07142047170741282,
+          "completed_positive_invoices": 40077,
+          "average_order_value_gbp": 510.92298445492423,
+          "median_order_value_gbp": 302.21999999999997,
+          "missing_customer_gross_sales_gbp": 3101456.1799999997,
+          "missing_customer_gross_sales_share": 0.1514659470109901,
+          "identified_customers": 5878,
+          "top_10_customer_net_value_share": 0.16207293200097256,
+          "jan_nov_2011_vs_2010_net_billed_growth": 0.025648100861152434,
+          "jan_nov_2011_vs_2010_gross_sales_growth": 0.01899986060418235,
+          "jan_nov_2011_vs_2010_cancellation_value_growth": 0.13186721930524548,
+          "unmatched_cancellation_lines": 3619,
+          "unmatched_cancellation_value_gbp": 717285.02,
+          "top_two_full_reversal_value_gbp": 245949.24,
+          "top_two_full_reversal_share_of_cancellations": 0.16817913937938306,
+          "exact_duplicate_candidate_rows_removed": 34335,
+          "duplicate_candidate_rate": 0.032167821685243465,
+          "duplicate_net_value_sensitivity_gbp": 431716.87,
+          "duplicate_gross_value_sensitivity_gbp": 496334.12,
+          "clean_rows": 1033036,
+          "missing_customer_rows": 235151,
+          "missing_customer_row_rate": 0.22763098285054925,
+          "zero_price_rows": 2621,
+          "negative_price_rows": 5,
+          "high_value_line_threshold_gbp": 841.5105600000127
+        }
+      ],
+      "methods": [
+        {
+          "language": "python",
+          "code": "Reconcile summary metrics from the same deduplicated transaction table used by every report component."
+        }
+      ],
+      "source": {
+        "label": "UCI Online Retail II: reconciled summary",
+        "files": [
+          "data\\raw\\online_retail_II.xlsx"
+        ],
+        "links": [
+          {
+            "label": "UCI Online Retail II",
+            "url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail"
+          }
+        ],
+        "filters": [
+          "Exact duplicate candidate rows excluded"
+        ],
+        "evidenceFlow": [
+          {
+            "title": "Source",
+            "detail": "UCI Online Retail II, a real UK online-retail transaction dataset."
+          },
+          {
+            "title": "Download",
+            "detail": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip"
+          },
+          {
+            "title": "Integrity",
+            "detail": "SHA-256 bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+          },
+          {
+            "title": "Transformation",
+            "detail": "analysis/run_analysis.py"
+          }
+        ],
+        "metricDefinitions": [
+          {
+            "label": "Gross billed sales",
+            "definition": "Sum of positive-quantity, positive-price, non-cancelled invoice lines after removing exact duplicate rows.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Cancellation value",
+            "definition": "Absolute signed value of cancellation/return lines with negative line amounts after exact-row deduplication.",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          },
+          {
+            "label": "Net billed value",
+            "definition": "Signed invoice-line value: quantity multiplied by unit price after exact-row deduplication. It is billed activity, not recognized revenue or cash collected.",
+            "formula": "SUM(quantity * unit_price_gbp)",
+            "componentIds": [
+              "report-executive-summary",
+              "report-monthly-billing",
+              "report-year-comparison",
+              "report-country-performance",
+              "report-product-risk",
+              "report-customer-concentration",
+              "report-quality"
+            ],
+            "sourceLineage": [
+              {
+                "files": [
+                  "data\\raw\\online_retail_II.xlsx"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "id": "report:443336a8-610a-4eb1-871a-7fafb7f578e5"
+}

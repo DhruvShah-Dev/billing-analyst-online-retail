@@ -1,0 +1,46 @@
+{
+  "source": {
+    "dataset": "UCI Online Retail II",
+    "source_url": "https://archive.ics.uci.edu/dataset/502/online%2Bretail",
+    "download_url": "https://archive.ics.uci.edu/static/public/502/online%2Bretail%2Bii.zip",
+    "file": "data\\raw\\online_retail_II.xlsx",
+    "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980",
+    "date_min": "2009-12-01T07:45:00",
+    "date_max": "2011-12-09T12:50:00",
+    "raw_rows": 1067371,
+    "raw_columns": 8
+  },
+  "cleaning": {
+    "exact_duplicate_candidate_rows_removed": 34335,
+    "duplicate_candidate_rate": 0.032167821685243465,
+    "duplicate_net_value_sensitivity_gbp": 431716.87,
+    "duplicate_gross_value_sensitivity_gbp": 496334.12,
+    "clean_rows": 1033036,
+    "missing_customer_rows": 235151,
+    "missing_customer_row_rate": 0.22763098285054925,
+    "zero_price_rows": 2621,
+    "negative_price_rows": 5,
+    "high_value_line_threshold_gbp": 841.5105600000127
+  },
+  "billing": {
+    "gross_sales_gbp": 20476260.448,
+    "cancellation_value_gbp": 1462424.1800000002,
+    "bad_debt_adjustment_gbp": 158676.13999999998,
+    "net_billed_value_gbp": 18855533.698,
+    "cancellation_rate": 0.07142047170741282,
+    "completed_positive_invoices": 40077,
+    "average_order_value_gbp": 510.92298445492423,
+    "median_order_value_gbp": 302.21999999999997,
+    "missing_customer_gross_sales_gbp": 3101456.1799999997,
+    "missing_customer_gross_sales_share": 0.1514659470109901,
+    "identified_customers": 5878,
+    "top_10_customer_net_value_share": 0.16207293200097256,
+    "jan_nov_2011_vs_2010_net_billed_growth": 0.025648100861152434,
+    "jan_nov_2011_vs_2010_gross_sales_growth": 0.01899986060418235,
+    "jan_nov_2011_vs_2010_cancellation_value_growth": 0.13186721930524548,
+    "unmatched_cancellation_lines": 3619,
+    "unmatched_cancellation_value_gbp": 717285.02,
+    "top_two_full_reversal_value_gbp": 245949.24,
+    "top_two_full_reversal_share_of_cancellations": 0.16817913937938306
+  }
+}

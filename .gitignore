@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local source data (download reproducibly with analysis/download_data.py)
+data/raw/*
+
+# Front-end dependencies and generated build output
+report-app/node_modules/
+report-app/dist/
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Visual QA captures retained locally; keep the curated portfolio image
+analysis/outputs/report-classic.png
+analysis/outputs/report-full.png
+analysis/outputs/report-light.png
+analysis/outputs/report-mobile.png
+
