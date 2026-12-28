@@ -92,6 +92,10 @@ npm run dev
 - [Excel workbook](dashboards/Billing_Operations.xlsx): dashboard, product, country and customer views, large cancellations, lookup, PivotTables and definitions.
 - [Power BI report](dashboards/Billing_Operations.pbip): overview, cancellations and customers.
 
+| Excel | Power BI |
+|---|---|
+| ![Excel dashboard: £9.18M gross sales and a 6.7% cancellation rate, January to November 2011](docs/images/excel-dashboard.png) | ![Power BI billing overview with the same figures](docs/images/power-bi-overview.png) |
+
 Rebuild both on Windows with Excel installed (Python packages: `pandas`, `xlsxwriter`, `openpyxl`, `pywin32`), then open the report in Power BI Desktop and choose **Refresh now**:
 
 ```powershell
