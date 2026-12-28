@@ -87,6 +87,18 @@ npm ci
 npm run dev
 ```
 
+## Excel workbook and Power BI report
+
+- [Excel workbook](dashboards/Billing_Operations.xlsx): dashboard, product, country and customer views, large cancellations, lookup, PivotTables and definitions.
+- [Power BI report](dashboards/Billing_Operations.pbip): overview, cancellations and customers.
+
+Rebuild both on Windows with Excel installed (Python packages: `pandas`, `xlsxwriter`, `openpyxl`, `pywin32`), then open the report in Power BI Desktop and choose **Refresh now**:
+
+```powershell
+python analysis/build_excel_workbook.py
+python analysis/build_powerbi.py
+```
+
 ## Repository structure
 
 ```text
@@ -95,7 +107,10 @@ billing-analyst-online-retail/
 |   |-- download_data.py            # Reproducible UCI download + checksum
 |   |-- run_analysis.py             # Cleaning, transformations, analysis
 |   |-- validate_analysis.py        # Independent DuckDB reconciliation
-|   `-- create_readme_charts.py     # Reproducible portfolio visuals
+|   |-- create_readme_charts.py     # Reproducible portfolio visuals
+|   |-- build_excel_workbook.py     # Excel workbook
+|   `-- build_powerbi.py            # Power BI project
+|-- dashboards/                     # Excel workbook and Power BI project
 |-- data/
 |   `-- processed/                  # Analysis-ready Parquet and CSV tables
 |-- docs/

@@ -1,0 +1,305 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "2.0.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "key_measures.cancelled_short": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Cancelled short"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cancelled": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.growth": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Growth"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Vs year before": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.rate_2010": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Rate 2010"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2010": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.rate_2011": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Rate 2011"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2011": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.sales_2010": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Sales 2010"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2010": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.sales_2011": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Sales 2011"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "2011": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.invoice_value": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Invoice value"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Value": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.product_cancelled": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Product cancelled"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cancelled": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.product_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Product sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gross sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.product_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Product rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Rate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.customer_sales": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Customer sales"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gross sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.customer_invoices": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Customer invoices"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Invoices": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.customer_cancellation_rate": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Customer cancellation rate"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Cancellation rate": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "key_measures.customer_sales_short": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Key measures",
+			          "ConceptualProperty": "Customer sales short"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "Gross sales": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

@@ -1,0 +1,21 @@
+table Country
+	lineageTag: 18b3fc6b-5476-561b-815c-f4af83d96d05
+
+	column Country
+		dataType: string
+		lineageTag: 164f72cd-f8f5-55a4-8fd0-b2ab23e202c9
+		summarizeBy: none
+		sourceColumn: Country
+
+	partition Country = m
+		mode: import
+		source =
+				let
+				  Text = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCjVQ0W7CMAx891fkV6AD1sEqtG7as2lMay1xKjcRKl8/t8BLzndxLj53qUjWGTZlyoqB8VEZbnFQZIEthZ5LNNRYvOmKdw5QoaCxakARCq6eAoqfoJpHLQZ36gb3RWO5BO7gjSSi/sGuaBoJxVUpxiKcZ9izLC9hrygdwcF+QZnhoERG35P07mgH1B2tfbU+cVKkAHXGMMMHjihwTEoIJ7qgJIET56GgWJJPDBmhoTyQPqZsuKclY5P0hjOc02p5TppLjwFaLJ7dRvFiPS1Lj6NZQ5tKHtzmqtyZPC7LaW/kaQHO94c5fA/Ia/Fj+civNm4XWTHT9BKPZupTfNE2Py+nkTq+Mnn4pSm7Wjyb/g8KOSzNpQEAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				  Heads = Table.PromoteHeaders(Text, [PromoteAllScalars=true]),
+				  Source = Table.ReplaceValue(Heads, "", null, Replacer.ReplaceValue, Table.ColumnNames(Heads)),
+				  Typed = Table.TransformColumnTypes(Source, {{"country", type text}}, "en-US"),
+				  Renamed = Table.RenameColumns(Typed, {{"country", "Country"}})
+				in
+				  Renamed
+

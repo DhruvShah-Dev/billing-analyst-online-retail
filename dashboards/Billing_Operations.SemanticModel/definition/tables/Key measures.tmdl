@@ -1,0 +1,285 @@
+table 'Key measures'
+	lineageTag: 14ca9bd6-e5b7-5dfa-b6f5-6923c14a6aa6
+
+	/// Positive invoice lines, January to November 2011.
+	measure 'Gross sales' = CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		displayFolder: 2011
+		lineageTag: 6a801490-edab-5606-835e-cfd3247c1387
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "\£#\,###\,##0", v >= 999.5, "\£#\,##0", "\£0")
+
+	/// Gross sales, shortened.
+	measure 'Gross sales short' = [Gross sales]
+		displayFolder: 2011
+		lineageTag: 82a1c6dc-c1c3-520c-a5c8-7c318be22c9f
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Gross sales less cancellations and bad debt, January to November 2011.
+	measure 'Net billed' = CALCULATE(SUM(Billing[net]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		displayFolder: 2011
+		lineageTag: 7324c45d-1560-57b0-93bf-bd78693716e2
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Cancelled and returned value, January to November 2011.
+	measure Cancelled = CALCULATE(SUM(Billing[cancelled]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		displayFolder: 2011
+		lineageTag: 4b20ad54-acf1-5935-b224-272597994941
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "\£#\,###\,##0", v >= 999.5, "\£#\,##0", "\£0")
+
+	/// Cancelled value, shortened.
+	measure 'Cancelled short' = [Cancelled]
+		displayFolder: 2011
+		lineageTag: 130b5cd6-9205-5616-aad5-42f909188379
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Cancelled value divided by gross sales in the same period.
+	measure 'Cancellation rate' = CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		formatString: 0.0%
+		displayFolder: 2011
+		lineageTag: 4d33bfb7-c896-5bc9-99fb-c9f55437f1b4
+
+	/// Completed sales invoices, January to November 2011.
+	measure 'Sales invoices' = CALCULATE(SUM(Billing[sales invoices]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		displayFolder: 2011
+		lineageTag: 554a6eab-1a44-5446-8c9e-d8b69c1a9006
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "#\,###\,##0", v >= 999.5, "#\,##0", "0")
+
+	/// Share of gross sales without a customer number.
+	measure 'Sales with no customer ID' = CALCULATE(DIVIDE(SUM(Billing[noid]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11)))
+		formatString: 0.0%
+		displayFolder: 2011
+		lineageTag: 7c507ee7-8094-591f-81b4-2a0df652666a
+
+	/// Change from January to November 2010.
+	measure Growth = VAR b = CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))) VAR r = DIVIDE([Gross sales], b) - 1 RETURN IF(b > 0 && r <= 10, r)
+		formatString: ▲ 0%;▼ 0%;0%
+		displayFolder: 2011
+		lineageTag: e5b1dc30-9541-579c-b133-6b44f7f8ef24
+
+	/// Gross sales in the month, 2010.
+	measure 'Sales 2010' = CALCULATE(SUM(Billing[gross]), KEEPFILTERS(Month[Year] = 2010), KEEPFILTERS(Month[num] <= 11))
+		formatString: \£#,0
+		displayFolder: By month
+		lineageTag: eab35e40-1e84-58b4-b709-d29bc8025036
+
+	/// Gross sales in the month, 2011.
+	measure 'Sales 2011' = CALCULATE(SUM(Billing[gross]), KEEPFILTERS(Month[Year] = 2011), KEEPFILTERS(Month[num] <= 11))
+		formatString: \£#,0
+		displayFolder: By month
+		lineageTag: b21ffa9e-d2ba-5b45-9a85-f52f837314cf
+
+	/// Cancellation rate in the month, 2010.
+	measure 'Rate 2010' = CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(Month[Year] = 2010), KEEPFILTERS(Month[num] <= 11))
+		formatString: 0%
+		displayFolder: By month
+		lineageTag: 482036eb-44c4-51ee-9dcc-6774a7d69cd9
+
+	/// Cancellation rate in the month, 2011.
+	measure 'Rate 2011' = CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(Month[Year] = 2011), KEEPFILTERS(Month[num] <= 11))
+		formatString: 0%
+		displayFolder: By month
+		lineageTag: 12b3d2d3-b922-5b23-b0a0-e9acc7616a17
+
+	/// Cancelled value, whole period.
+	measure 'Product cancelled' = SUM(Products[cancelled])
+		displayFolder: Whole period
+		lineageTag: bea295b8-e2de-5fee-98d5-1bd07586ef72
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Gross sales, whole period.
+	measure 'Product sales' = SUM(Products[gross])
+		displayFolder: Whole period
+		lineageTag: 1bf9c226-b1d6-5661-95da-a41be4d45c41
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "\£#\,###\,##0", v >= 999.5, "\£#\,##0", "\£0")
+
+	/// Cancelled value divided by gross sales.
+	measure 'Product rate' = DIVIDE([Product cancelled], [Product sales])
+		formatString: 0.0%
+		displayFolder: Whole period
+		lineageTag: 64cb7125-6f6c-5bd7-ad6d-db2bd7ee2aeb
+
+	/// Value of cancelled invoices, whole period.
+	measure 'Invoice value' = SUM(Cancellations[value])
+		displayFolder: Whole period
+		lineageTag: 9968d33f-ddfe-513b-bad1-f7c8c8564762
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "\£#\,###\,##0", v >= 999.5, "\£#\,##0", "\£0")
+
+	/// Number of cancelled invoices, whole period.
+	measure 'Cancelled invoices' = COUNTROWS(Cancellations)
+		displayFolder: Whole period
+		lineageTag: 74ee7284-576b-5ee2-af5c-07366346faf2
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "#\,###\,##0", v >= 999.5, "#\,##0", "0")
+
+	/// The largest cancelled invoice.
+	measure 'Largest cancellation' = MAX(Cancellations[value])
+		displayFolder: Whole period
+		lineageTag: 42a0cbaf-2057-5aad-9cd8-9b21a87c264e
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Two largest cancelled invoices as a share of all cancelled invoices.
+	measure 'Share of the two largest' = DIVIDE(SUMX(TOPN(2, Cancellations, Cancellations[value]), Cancellations[value]), [Invoice value])
+		formatString: 0.0%
+		displayFolder: Whole period
+		lineageTag: cecba5eb-97ab-5a82-8224-7572b843789d
+
+	/// Gross sales, whole period.
+	measure 'Customer sales' = SUM(Customers[gross])
+		displayFolder: Whole period
+		lineageTag: c1593031-b3fe-5387-aa3e-3ba9b5ac2979
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "\£#\,###\,##0", v >= 999.5, "\£#\,##0", "\£0")
+
+	/// Gross sales, shortened.
+	measure 'Customer sales short' = [Customer sales]
+		displayFolder: Whole period
+		lineageTag: 736af140-16a4-597a-9bd5-577e055e5965
+
+		formatStringDefinition = VAR v = SELECTEDMEASURE() VAR a = ABS(v) RETURN """" & IF(v < 0, "-") & "£" & SWITCH(TRUE(), a >= 999500000, FORMAT(a / 1000000000, "0.00") & "B", a >= 999500, FORMAT(a / 1000000, "0.00") & "M", a >= 999.5, FORMAT(a / 1000, "0") & "K", FORMAT(a, "0")) & """"
+
+	/// Sales invoices, whole period.
+	measure 'Customer invoices' = SUM(Customers[invoices])
+		displayFolder: Whole period
+		lineageTag: e7b531d5-0d23-5537-9684-b20a086b6e4b
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "#\,###\,##0", v >= 999.5, "#\,##0", "0")
+
+	/// Cancelled value divided by gross sales.
+	measure 'Customer cancellation rate' = DIVIDE(SUM(Customers[cancelled]), [Customer sales])
+		formatString: 0.0%
+		displayFolder: Whole period
+		lineageTag: c85f9698-1c4f-5df9-bcba-3cf62b85c0a0
+
+	/// Customers with at least one sale.
+	measure 'Customers (count)' = COUNTROWS(Customers)
+		displayFolder: Whole period
+		lineageTag: 13b4b8bf-8384-59e4-9ce4-1583cc36d190
+
+		formatStringDefinition = VAR v = ABS(SELECTEDMEASURE()) RETURN SWITCH(TRUE(), v >= 999999.5, "#\,###\,##0", v >= 999.5, "#\,##0", "0")
+
+	/// Share of sales from the ten largest customers.
+	measure 'Top 10 share' = DIVIDE(SUMX(TOPN(10, Customers, Customers[gross]), Customers[gross]), [Customer sales])
+		formatString: 0.0%
+		displayFolder: Whole period
+		lineageTag: a8989d21-b85d-5a81-8d08-24af252e540c
+
+	measure 'Note gross' = VAR b = CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))) RETURN IF(b > 0, FORMAT(DIVIDE(CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))), b) - 1, "▲ 0.0%;▼ 0.0%;0.0%") & " vs 2010", "No 2010 sales")
+		isHidden
+		displayFolder: Text
+		lineageTag: 93ce3132-12c4-58cf-b81f-cda47786bb25
+
+	measure 'Color gross' = VAR d = ROUND(CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(SUM(Billing[gross]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))), 4) RETURN SWITCH(SIGN(d), 1, "#006C10", -1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: 2abc2db8-a35a-5f0d-8693-671ccc30ae65
+
+	measure 'Note net' = VAR b = CALCULATE(SUM(Billing[net]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))) RETURN IF(b > 0, FORMAT(DIVIDE(CALCULATE(SUM(Billing[net]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))), b) - 1, "▲ 0.0%;▼ 0.0%;0.0%") & " vs 2010", "No 2010 sales")
+		isHidden
+		displayFolder: Text
+		lineageTag: 8e8c0382-f29c-5c26-98f0-7adb9b4b5084
+
+	measure 'Color net' = VAR d = ROUND(CALCULATE(SUM(Billing[net]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(SUM(Billing[net]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))), 4) RETURN SWITCH(SIGN(d), 1, "#006C10", -1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: 435c16a4-bd9f-5a0d-a974-19b72c2e957a
+
+	measure 'Note rate' = FORMAT((CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11)))) * 100, "▲ 0.0;▼ 0.0;0.0") & " pts vs 2010"
+		isHidden
+		displayFolder: Text
+		lineageTag: 9771ff7f-cae2-5af8-872c-514bdc8194b3
+
+	measure 'Color rate' = VAR d = ROUND(CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(DIVIDE(SUM(Billing[cancelled]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))), 4) RETURN SWITCH(SIGN(d), -1, "#006C10", 1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: c84e90f7-c2c8-5c7a-a15e-e8765cd3585b
+
+	measure 'Note invoices' = VAR b = CALCULATE(SUM(Billing[sales invoices]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))) RETURN IF(b > 0, FORMAT(DIVIDE(CALCULATE(SUM(Billing[sales invoices]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))), b) - 1, "▲ 0.0%;▼ 0.0%;0.0%") & " vs 2010", "No 2010 sales")
+		isHidden
+		displayFolder: Text
+		lineageTag: c3f27ac3-0834-57e6-a1b4-faa932416dfa
+
+	measure 'Color invoices' = VAR d = ROUND(CALCULATE(SUM(Billing[sales invoices]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(SUM(Billing[sales invoices]), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))), 4) RETURN SWITCH(SIGN(d), 1, "#006C10", -1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: 8f92fe95-b017-5721-8025-d8e107987c7e
+
+	measure 'Note noid' = FORMAT((CALCULATE(DIVIDE(SUM(Billing[noid]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(DIVIDE(SUM(Billing[noid]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11)))) * 100, "▲ 0.0;▼ 0.0;0.0") & " pts vs 2010"
+		isHidden
+		displayFolder: Text
+		lineageTag: 21e3856c-0ac8-5646-a0ee-d679b37a7504
+
+	measure 'Color noid' = VAR d = ROUND(CALCULATE(DIVIDE(SUM(Billing[noid]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2011 && Month[num] <= 11))) - CALCULATE(DIVIDE(SUM(Billing[noid]), SUM(Billing[gross])), KEEPFILTERS(FILTER(ALL(Month), Month[Year] = 2010 && Month[num] <= 11))), 4) RETURN SWITCH(SIGN(d), -1, "#006C10", 1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: 6036b91a-402b-5c71-b9e1-3ddf92e2ae2d
+
+	measure 'Note whole' = "Dec 2009 to Dec 9, 2011"
+		isHidden
+		displayFolder: Text
+		lineageTag: 98fcb558-915c-5282-9651-4a8433557257
+
+	measure 'Note two' = "of cancelled invoice value"
+		isHidden
+		displayFolder: Text
+		lineageTag: 4e8a9f1b-fdcf-5d22-bad1-eaf45f894362
+
+	measure 'Note largest' = MAXX(TOPN(1, Cancellations, Cancellations[value]), "Invoice " & Cancellations[Invoice])
+		isHidden
+		displayFolder: Text
+		lineageTag: 66d4588b-1ec5-57a7-a513-eedf40f2e9bf
+
+	measure 'Growth color' = SWITCH(SIGN([Growth]), 1, "#006C10", -1, "#A32021", "#5B6470")
+		isHidden
+		displayFolder: Text
+		lineageTag: b02a6f58-be8b-50e3-971c-85820d11ed02
+
+	measure 'Country rate fill' = SWITCH(TRUE(), [Cancellation rate] >= 0.2, "#FBE1E1", [Cancellation rate] >= 0.1, "#FFF0CC", "#FFFFFF")
+		isHidden
+		displayFolder: Text
+		lineageTag: eea2612d-ecfb-5030-8816-62a37e00a957
+
+	measure 'Country rate ink' = SWITCH(TRUE(), [Cancellation rate] >= 0.2, "#A32021", [Cancellation rate] >= 0.1, "#7A5200", "#191919")
+		isHidden
+		displayFolder: Text
+		lineageTag: 2610ba31-c63f-5975-ba3b-cd368ea0c50e
+
+	measure 'Product rate fill' = SWITCH(TRUE(), [Product rate] >= 0.2, "#FBE1E1", [Product rate] >= 0.1, "#FFF0CC", "#FFFFFF")
+		isHidden
+		displayFolder: Text
+		lineageTag: f4564de4-d0a0-5b47-a506-1afc5b231b2d
+
+	measure 'Product rate ink' = SWITCH(TRUE(), [Product rate] >= 0.2, "#A32021", [Product rate] >= 0.1, "#7A5200", "#191919")
+		isHidden
+		displayFolder: Text
+		lineageTag: a5e31475-4339-5b36-aa8a-acc69e441600
+
+	measure 'Customer rate fill' = SWITCH(TRUE(), [Customer cancellation rate] >= 0.2, "#FBE1E1", [Customer cancellation rate] >= 0.1, "#FFF0CC", "#FFFFFF")
+		isHidden
+		displayFolder: Text
+		lineageTag: 4c2274d5-7b21-5e91-adc6-af9eeca13ffb
+
+	measure 'Customer rate ink' = SWITCH(TRUE(), [Customer cancellation rate] >= 0.2, "#A32021", [Customer cancellation rate] >= 0.1, "#7A5200", "#191919")
+		isHidden
+		displayFolder: Text
+		lineageTag: 74ac81a1-32c7-5ba9-9677-edff575626ad
+
+	column Blank
+		isHidden
+		lineageTag: d4b8a7c7-52f1-5815-846d-ed37419bb53d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Blank]
+
+	partition 'Key measures' = calculated
+		mode: import
+		source = ROW("Blank", BLANK())
+

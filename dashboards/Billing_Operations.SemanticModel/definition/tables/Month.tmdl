@@ -1,0 +1,46 @@
+table Month
+	lineageTag: 4fb9a0e2-8090-5b60-bfcc-7f334283bc50
+
+	column Month
+		dataType: dateTime
+		isKey
+		formatString: mmm yyyy
+		lineageTag: e351485e-937e-5fac-8bdf-3115c9ac73c7
+		summarizeBy: none
+		sourceColumn: Month
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Month name'
+		dataType: string
+		lineageTag: f7b5d465-2cd7-5277-9dc5-7b36d4566b11
+		summarizeBy: none
+		sourceColumn: Month name
+		sortByColumn: num
+
+	column num
+		dataType: int64
+		isHidden
+		lineageTag: 563beebf-7029-5522-bdd3-5bd8bde1a998
+		summarizeBy: none
+		sourceColumn: num
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 3a77f4fd-db68-5208-ac53-8e802e7a7ef9
+		summarizeBy: none
+		sourceColumn: Year
+
+	partition Month = m
+		mode: import
+		source =
+				let
+				  Text = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAACCl3QywqDMBCF4b3PcoSMd5eF0kWh7aJPkEpoFzWKaMG3r4kOTLL9GBLO3w92/sDq3sAuPVajpyRTqk0pSxXhbDpQBicbk9rM8VVbEBwc6o8v5oVMau70pifkUgunp3FCIbXcb1eUUiv/22JRSa13/aKW2vh3lzcaqa3TpxnRCvVD8OhmkJLsx92HH0iui1LsTHEKOjRMwRqmYA1TsIYpWMMUrGEK1jAFa5ji0DgFc5SCOUpByR/DpPhNQQIAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				  Heads = Table.PromoteHeaders(Text, [PromoteAllScalars=true]),
+				  Source = Table.ReplaceValue(Heads, "", null, Replacer.ReplaceValue, Table.ColumnNames(Heads)),
+				  Typed = Table.TransformColumnTypes(Source, {{"month", type date}, {"name", type text}, {"num", Int64.Type}, {"year", Int64.Type}}, "en-US"),
+				  Renamed = Table.RenameColumns(Typed, {{"month", "Month"}, {"name", "Month name"}, {"year", "Year"}})
+				in
+				  Renamed
+

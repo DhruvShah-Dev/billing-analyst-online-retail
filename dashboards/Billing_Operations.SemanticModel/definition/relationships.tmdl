@@ -1,0 +1,20 @@
+relationship 791928dd-4d31-5e1f-9caa-e3249ab8fc51
+	fromColumn: Billing.month
+	toColumn: Month.Month
+
+relationship 4ed9ec28-cfcb-5408-8f20-492e2b295126
+	fromColumn: Billing.country
+	toColumn: Country.Country
+
+relationship 81be0466-5375-548a-9456-e02071dcbcfe
+	fromColumn: Customers.country
+	toColumn: Country.Country
+
+relationship f16ae351-deb7-54a7-ad35-fc5bfa370f62
+	fromColumn: Cancellations.country
+	toColumn: Country.Country
+
+relationship b2d2c5b4-5465-5163-bd2e-fb63f165ca30
+	fromColumn: Cancellations.month
+	toColumn: Month.Month
+

@@ -1,0 +1,113 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 863.514234534637,
+            "y": 227.12919232221248
+          },
+          "nodeIndex": "Key measures",
+          "nodeLineageTag": "14ca9bd6-e5b7-5dfa-b6f5-6923c14a6aa6",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 319.97135835369829,
+            "y": 456.25838464442495
+          },
+          "nodeIndex": "Billing",
+          "nodeLineageTag": "a91090b1-f790-5177-a085-cdb054f1454b",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 344.26791562973585,
+            "y": -50
+          },
+          "nodeIndex": "Cancellations",
+          "nodeLineageTag": "7e59a18b-c41e-5629-9720-e79a9ee00bce",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 629.51423453463713,
+            "y": 228.44372384529498
+          },
+          "nodeIndex": "Country",
+          "nodeLineageTag": "18b3fc6b-5476-561b-815c-f4af83d96d05",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 607.23960003111836,
+            "y": 384.25376838306528
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "1cabf8a9-58a0-56ed-af72-199f8eb25457",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 224.85197563740604
+          },
+          "nodeIndex": "Month",
+          "nodeLineageTag": "4fb9a0e2-8090-5b60-bfcc-7f334283bc50",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1147.5142345346371,
+            "y": 301.12919232221248
+          },
+          "nodeIndex": "Products",
+          "nodeLineageTag": "d4040ec0-436b-5cf5-b535-9b151221dc96",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
